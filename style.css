@@ -166,7 +166,7 @@ main {
 .part2{
      
     margin-left: 32%;
-    width: 65%;
+    width: 60%;
     min-height: 80vh;
     padding: 20px;
     background: linear-gradient(135deg, #d361b5, #c722af, #da82d1);
@@ -185,9 +185,9 @@ main {
 .s2 {
     
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     justify-items: center;
-    gap: 25px;
+    gap: 20px;
 }
 
 
@@ -195,7 +195,7 @@ main {
 .con1 {
 
     width: 100%;
-    max-width: 250px;
+    max-width: 200px;
     height: 350px;
     margin-top: 20px;
     background: linear-gradient(135deg, #620d4b, #c722af, #a62399);
